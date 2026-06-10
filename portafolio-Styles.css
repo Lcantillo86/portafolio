@@ -1,0 +1,19 @@
+/*esquema base de creacion css*/
+
+body {
+    font-family: comic, sans-serif;
+    text-align: center;
+    margin-top: 200px;
+
+}
+
+h1 {
+color: #1c6497
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+
+}
+
